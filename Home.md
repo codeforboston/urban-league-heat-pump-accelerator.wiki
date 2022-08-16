@@ -27,4 +27,4 @@ Our team is split up into 5 buckets:
 * Join us for Hack nights every Tuesday 7-9PM ET by signing up for our zoom on our [website](https://www.codeforboston.org/)!
 * Find us on slack which you can do by visiting our [website](https://www.codeforboston.org/)!
 * Come find us in the Slack CHannel `#urban-league-heat-pump-accelerator`
-* See how to create a new issue [creating-a-new-issue]
+* See how to [create a new issue](/Creating-a-New-Issue)
